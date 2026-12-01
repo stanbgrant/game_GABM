@@ -78,8 +78,10 @@ GitHub 上有现成的"从零到 Agent"实战教程，跟着跑通即可。
 | `abm_llm/decision.py` | LLM 决策协议：system prompt、JSON 解析、幻觉护栏、失败回退（`HybridDecider`），prompt 构造可随模型注入 |
 | `abm_llm/llm_client.py` | OpenAI 兼容客户端（Kimi / DeepSeek，stdlib 零依赖，429/5xx 退避重试）+ 离线 Mock 客户端 |
 | `logs/` | 每步汇总 + 每条 LLM 决策的 JSONL 日志（含 fallback 原因） |
+| `vendor/llle/` | ABM 科研仓库的最小只读快照（约 1 MB，台式机克隆即可跑，详见 `vendor/README.md`） |
+| `requirements.txt` | 依赖清单（numpy / pandas / mesa），台式机 `pip install -r requirements.txt` |
 
-说明：真实 ABM 引擎（M0/M2）一律只读引用 `D:\AAresearch\ABM\llle\2_ABM`，本项目不保存引擎副本。
+引擎路径解析顺序：环境变量 `ABM_ROOT` → 本机科研仓库（`D:\AAresearch\ABM\llle`）→ `vendor/llle` 快照。笔记本上跑用真仓库，台式机上自动落到快照。
 
 ## 六、参考资源
 

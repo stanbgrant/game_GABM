@@ -1,0 +1,36 @@
+{
+  "spec_version": "TW-ABM-1.0",
+  "merge_order": ["base", "preset", "case.overrides"],
+  "base": {
+    "mode": "M0_expected",
+    "population": {"n": 2700, "initial_shares": [0.04, 0.03, 0.93], "require_interior": true},
+    "economics": {"phi0": 100.0, "sigma": 0.4, "c0": 0.6, "g": 0.3, "mu": 0.15, "rho": 0.3, "nu0": 0.4, "beta": 1.0, "noise_halfwidth": 0.0},
+    "learning": {"rule": "pairwise", "profit_window": 1, "peer_window": 1, "inertia": 0.0, "pair_intensity": 0.1, "tie_policy": "exact_cross_strategy_stay"},
+    "mechanisms": {"scale_feedback": false, "cost_learning": false, "reputation": false, "mimicry_learning": false, "peer_effect": false, "dynamic_gain": false},
+    "history": {"cost_step": 0.01, "report_impact": 0.5, "mimicry_horizon": 100.0, "initial_mimicry": 0.0, "cost_decay_strategies": ["TW", "N"]},
+    "punishment": {"duration": 1, "policy": "tw_state_calendar", "redetect_during_penalty": false},
+    "gain_extension": {"stock_max": 100.0, "investment_step": 1.0, "depreciation": 0.01, "gain_max": 0.6},
+    "network": {"kind": "global", "rows": 60, "cols": 65, "edge_list_path": null},
+    "initialization": {"allocation": "largest_remainder_T_TW_N", "history_noise_halfwidth": 0.0},
+    "run": {"horizon": 10000, "burn_in": 5000, "terminal_window": 1000, "replicates": 50, "base_seed": 20261002, "early_stop": false},
+    "timing": "settle_then_synchronous_update",
+    "random": {"generator": "PCG64", "streams": ["graph", "initial_strategy", "initial_history", "profit_noise", "detection", "strategy_update"]}
+  },
+  "presets": {
+    "M0_expected": {},
+    "M0_realized": {"mode": "M0_realized"},
+    "M0_realized_noise": {"mode": "M0_realized", "economics": {"noise_halfwidth": 0.05}},
+    "M1_core": {"mode": "M1", "learning": {"rule": "ille_best"}},
+    "M1_local": {"mode": "M1", "learning": {"rule": "ille_best"}, "network": {"kind": "moore_torus"}},
+    "M1_behavior": {"mode": "M1", "learning": {"rule": "ille_best", "profit_window": 8, "peer_window": 8, "inertia": 0.05}, "network": {"kind": "moore_torus"}, "mechanisms": {"peer_effect": true}},
+    "M1_full": {"mode": "M1", "learning": {"rule": "ille_best", "profit_window": 8, "peer_window": 8, "inertia": 0.05}, "network": {"kind": "moore_torus"}, "mechanisms": {"scale_feedback": true, "cost_learning": true, "reputation": true, "mimicry_learning": true, "peer_effect": true}},
+    "M1_long_penalty": {"mode": "M1", "learning": {"rule": "ille_best", "profit_window": 8, "peer_window": 8, "inertia": 0.05}, "network": {"kind": "moore_torus"}, "mechanisms": {"scale_feedback": true, "cost_learning": true, "reputation": true, "mimicry_learning": true, "peer_effect": true}, "punishment": {"duration": 3}},
+    "M2_dynamic_gain": {"mode": "M2", "learning": {"rule": "ille_best", "profit_window": 8, "peer_window": 8, "inertia": 0.05}, "network": {"kind": "moore_torus"}, "mechanisms": {"scale_feedback": true, "cost_learning": true, "reputation": true, "mimicry_learning": true, "peer_effect": true, "dynamic_gain": true}}
+  },
+  "cases": {
+    "a": {"overrides": {"economics": {"g": 0.1, "nu0": 0.3}}, "expected_theory": {"A": -0.1, "C": -0.135, "shares": [0.0, 0.0, 1.0]}},
+    "b": {"overrides": {"economics": {"g": 0.3, "nu0": 0.4}}, "expected_theory": {"A": 0.1, "C": -0.08, "shares": [0.32727272727272727, 0.6727272727272727, 0.0]}},
+    "c": {"overrides": {"economics": {"g": 0.3, "nu0": 0.85}}, "expected_theory": {"A": 0.1, "C": 0.1675, "shares": [0.0, 1.0, 0.0]}},
+    "d": {"overrides": {"economics": {"g": 0.5, "nu0": 0.5}}, "expected_theory": {"A": 0.3, "C": -0.025, "shares": [1.0, 0.0, 0.0]}}
+  }
+}

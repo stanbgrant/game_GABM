@@ -1,0 +1,145 @@
+TY  - CONF
+TI  - Generative Agents: Interactive Simulacra of Human Behavior
+AU  - Park, Joon Sung
+AU  - O'Brien, Joseph C.
+AU  - Cai, Carrie J.
+AU  - Morris, Meredith Ringel
+AU  - Liang, Percy
+AU  - Bernstein, Michael S.
+PY  - 2023
+T2  - Proceedings of UIST 2023
+DO  - 10.1145/3586183.3606763
+UR  - https://arxiv.org/abs/2304.03442
+N1  - GitHub: https://github.com/joonspk-research/generative_agents | 工程化复刻: https://github.com/a16z-infra/ai-town
+KW  - LLM agent
+KW  - generative agents
+KW  - memory stream
+KW  - game NPC
+L1  - file:///C:/Users/stanb/Downloads/2304.03442v2.pdf
+ER  -
+
+TY  - CONF
+TI  - EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities
+AU  - Li, Nian
+AU  - Gao, Chen
+AU  - Li, Mingyu
+AU  - Li, Yong
+AU  - Liao, Qingmin
+PY  - 2024
+T2  - Proceedings of ACL 2024 (Outstanding Paper Award)
+DO  - 10.18653/v1/2024.acl-long.829
+UR  - https://arxiv.org/abs/2310.10436
+N1  - GitHub: https://github.com/tsinghua-fib-lab/ACL24-EconAgent
+KW  - LLM agent
+KW  - agent-based modeling
+KW  - macroeconomic simulation
+KW  - perception-memory-action
+L1  - file:///C:/Users/stanb/Downloads/2310.10436v2.pdf
+ER  -
+
+TY  - JOUR
+TI  - Large language models empowered agent-based modeling and simulation: a survey and perspectives
+AU  - Gao, Chen
+AU  - Lan, Xiaochong
+AU  - Li, Nian
+AU  - Yuan, Yuan
+AU  - Fu, Jingtao
+AU  - Li, Zhihong
+AU  - Li, Depeng
+AU  - Li, Yong
+PY  - 2024
+T2  - Humanities and Social Sciences Communications
+VL  - 11
+DO  - 10.1057/s41599-024-03611-3
+UR  - https://www.nature.com/articles/s41599-024-03611-3
+N1  - arXiv: https://arxiv.org/abs/2312.11970
+KW  - LLM agent
+KW  - agent-based modeling
+KW  - survey
+L1  - file:///C:/Users/stanb/Downloads/s41599-024-03611-3.pdf
+ER  -
+
+TY  - CONF
+TI  - ReAct: Synergizing Reasoning and Acting in Language Models
+AU  - Yao, Shunyu
+AU  - Zhao, Jeffrey
+AU  - Yu, Dian
+AU  - Du, Nan
+AU  - Shafran, Izhak
+AU  - Narasimhan, Karthik
+AU  - Cao, Yuan
+PY  - 2023
+T2  - ICLR 2023
+UR  - https://arxiv.org/abs/2210.03629
+N1  - GitHub: https://github.com/ysymyth/ReAct
+KW  - ReAct
+KW  - tool use
+KW  - reasoning
+KW  - LLM agent
+ER  -
+
+TY  - CONF
+TI  - Reflexion: Language Agents with Verbal Reinforcement Learning
+AU  - Shinn, Noah
+AU  - Cassano, Federico
+AU  - Gopinath, Ashwin
+AU  - Narasimhan, Karthik
+AU  - Yao, Shunyu
+PY  - 2023
+T2  - NeurIPS 2023
+UR  - https://arxiv.org/abs/2303.11366
+N1  - GitHub: https://github.com/noahshinn/reflexion
+KW  - reflection
+KW  - episodic memory
+KW  - LLM agent
+ER  -
+
+TY  - JOUR
+TI  - Cognitive Architectures for Language Agents
+AU  - Sumers, Theodore
+AU  - Yao, Shunyu
+AU  - Narasimhan, Karthik
+AU  - Griffiths, Thomas L.
+PY  - 2023
+UR  - https://arxiv.org/abs/2309.02427
+N1  - CoALA 框架：agent 认知架构与记忆分类（工作/情景/语义/程序记忆）
+KW  - cognitive architecture
+KW  - agent memory
+KW  - CoALA
+ER  -
+
+TY  - JOUR
+TI  - Voyager: An Open-Ended Embodied Agent with Large Language Models
+AU  - Wang, Guanzhi
+AU  - Xie, Yuqi
+AU  - Jiang, Yunfan
+AU  - Mandlekar, Ajay
+AU  - Xiao, Chaowei
+AU  - Zhu, Yuke
+AU  - Fan, Linxi
+AU  - Anandkumar, Anima
+PY  - 2023
+UR  - https://arxiv.org/abs/2305.16291
+N1  - GitHub: https://github.com/MineDojo/Voyager | Minecraft 开放世界 agent：自动课程+技能库+迭代提示
+KW  - embodied agent
+KW  - Minecraft
+KW  - skill library
+KW  - game agent
+ER  -
+
+TY  - JOUR
+TI  - AgentSims: An Open-Source Sandbox for Large Language Model Evaluation
+AU  - Lin, Jiaju
+AU  - Zhao, Haoran
+AU  - Zhang, Aochi
+AU  - Wu, Yiting
+AU  - Ping, Huqi
+AU  - Chen, Qin
+PY  - 2023
+UR  - https://arxiv.org/abs/2308.04026
+N1  - GitHub: https://github.com/py499372727/AgentSims | Smallville 式小镇沙盒，可插拔 LLM
+KW  - LLM agent
+KW  - sandbox
+KW  - town simulation
+KW  - game NPC
+ER  -

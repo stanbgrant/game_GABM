@@ -17,7 +17,6 @@ created: "2026-12-01"
 
 # EconAgent：面向宏观经济活动模拟的大语言模型智能体
 
-## 元数据
 - **作者**：Nian Li, Chen Gao（通讯）, Mingyu Li, Yong Li（清华大学），Qingmin Liao（清华深研院）
 - **年份**：2024
 - **期刊/会议**：ACL 2024 Long Paper，**Outstanding Paper Award**

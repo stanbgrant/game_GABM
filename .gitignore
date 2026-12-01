@@ -9,3 +9,9 @@ logs/
 # 密钥绝不进库
 .env
 *.key
+
+# 外部克隆（独立 git 仓库，不进本库）
+Econ/
+
+# Obsidian 个人配置
+.obsidian/

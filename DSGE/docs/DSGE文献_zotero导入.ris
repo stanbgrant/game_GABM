@@ -1,0 +1,447 @@
+TY  - JOUR
+TI  - The economy needs agent-based modelling
+AU  - Farmer, J. Doyne
+AU  - Foley, Duncan
+PY  - 2009
+T2  - Nature
+VL  - 460
+IS  - 7256
+SP  - 685
+EP  - 686
+DO  - 10.1038/460685a
+UR  - https://www.nature.com/articles/460685a
+N1  - ABM 宣言级评论：金融危机后主流宏观失灵，ABM 是替代路线 | zotero_key: Farmer2009EconomyABM
+KW  - ABM
+KW  - DSGE批评
+KW  - 方法论
+ER  -
+
+TY  - JOUR
+TI  - Macroeconomic policy in DSGE and agent-based models
+AU  - Fagiolo, Giorgio
+AU  - Roventini, Andrea
+PY  - 2012
+T2  - Revue de l'OFCE
+IS  - 124
+SP  - 67
+EP  - 116
+DO  - 10.3917/reof.124.0067
+UR  - https://www.cairn.info/revue-de-l-ofce-2012-5-page-67.htm
+N1  - DSGE vs ABM 最系统的方法论对比综述 | zotero_key: Fagiolo2012MacroPolicyDSGEABM
+KW  - DSGE
+KW  - ABM
+KW  - 方法论对比
+ER  -
+
+TY  - JOUR
+TI  - More is different ... and complex! the case for agent-based macroeconomics
+AU  - Dosi, Giovanni
+AU  - Roventini, Andrea
+PY  - 2019
+T2  - Journal of Evolutionary Economics
+VL  - 29
+IS  - 1
+SP  - 1
+EP  - 37
+DO  - 10.1007/s00191-019-00609-y
+UR  - https://link.springer.com/article/10.1007/s00191-019-00609-y
+N1  - ABM 宏观纲领文件：加总谬误、异质性、涌现 | zotero_key: Dosi2019MoreDifferentComplex
+KW  - ABM
+KW  - 方法论
+KW  - 涌现
+ER  -
+
+TY  - JOUR
+TI  - An interdisciplinary model for macroeconomics
+AU  - Haldane, Andrew G.
+AU  - Turrell, Arthur E.
+PY  - 2018
+T2  - Oxford Review of Economic Policy
+VL  - 34
+IS  - 1-2
+SP  - 219
+EP  - 251
+UR  - https://academic.oup.com/oxrep/article-abstract/34/1-2/219/4781817
+N1  - 英国央行首席经济学家视角：DSGE 的局限与跨学科/ABM 出路 | zotero_key: Haldane2018InterdisciplinaryMacro
+KW  - DSGE批评
+KW  - ABM
+KW  - 复杂性
+ER  -
+
+TY  - JOUR
+TI  - Where modern macroeconomics went wrong
+AU  - Stiglitz, Joseph E.
+PY  - 2018
+T2  - Oxford Review of Economic Policy
+VL  - 34
+IS  - 1-2
+SP  - 70
+EP  - 106
+UR  - https://academic.oup.com/oxrep/article-abstract/34/1-2/70/4781745
+N1  - 对 DSGE 代表性的批判：代表性主体假设抹掉了分配与协调失灵 | zotero_key: Stiglitz2018MacroWrong
+KW  - DSGE批评
+KW  - 方法论
+ER  -
+
+TY  - OPRC
+TI  - Do DSGE Models Have a Future?
+AU  - Blanchard, Olivier
+PY  - 2016
+T2  - PIIE Policy Brief
+IS  - PB16-11
+PB  - Peterson Institute for International Economics
+UR  - https://www.piie.com/publications/policy-briefs/do-dsge-models-have-future
+N1  - DSGE 阵营的自我批评与五点辩护——对照论文里"公平呈现对方"的范本 | zotero_key: Blanchard2016DSGEFuture
+KW  - DSGE
+KW  - 方法论
+ER  -
+
+TY  - JOUR
+TI  - Economic forecasting with an agent-based model
+AU  - Poledna, Sebastian
+AU  - Miess, Michael G.
+AU  - Hommes, Cars
+AU  - Rabitsch, Katrin
+PY  - 2023
+T2  - European Economic Review
+VL  - 151
+DO  - 10.1016/j.euroecorev.2022.104306
+UR  - https://doi.org/10.1016/j.euroecorev.2022.104306
+N1  - 首个样本外预测击败 VAR/DSGE 的 ABM（奥地利经济，百万级主体）| GitHub: https://github.com/iiasa/abm | zotero_key: Poledna2023ABMForecasting
+KW  - ABM
+KW  - 预测
+KW  - DSGE对比
+ER  -
+
+TY  - JOUR
+TI  - Rising to the challenge: Bayesian estimation and forecasting techniques for macroeconomic agent based models
+AU  - Delli Gatti, Domenico
+AU  - Grazzini, Jakob
+PY  - 2020
+T2  - Journal of Economic Behavior & Organization
+VL  - 178
+SP  - 875
+EP  - 902
+UR  - https://www.sciencedirect.com/science/article/pii/S016726812030357X
+N1  - 回应"ABM 不能做计量估计"的标杆：ABM 的贝叶斯估计流程 | zotero_key: DelliGatti2020BayesianABM
+KW  - ABM
+KW  - 贝叶斯估计
+KW  - 方法论
+ER  -
+
+TY  - JOUR
+TI  - Schumpeter meeting Keynes: A policy-friendly model of endogenous growth and business cycles
+AU  - Dosi, Giovanni
+AU  - Fagiolo, Giorgio
+AU  - Roventini, Andrea
+PY  - 2010
+T2  - Journal of Economic Dynamics and Control
+VL  - 34
+IS  - 9
+SP  - 1748
+EP  - 1767
+DO  - 10.1016/j.jedc.2010.06.018
+UR  - https://doi.org/10.1016/j.jedc.2010.06.018
+N1  - K+S 模型：ABM 做政策对照实验的范本（技术政策 × 货币政策） | zotero_key: Dosi2010SchumpeterKeynes
+KW  - ABM
+KW  - 政策实验
+KW  - 内生增长
+ER  -
+
+TY  - JOUR
+TI  - Time to Build and Aggregate Fluctuations
+AU  - Kydland, Finn E.
+AU  - Prescott, Edward C.
+PY  - 1982
+T2  - Econometrica
+VL  - 50
+IS  - 6
+SP  - 1345
+EP  - 1370
+DO  - 10.2307/1913386
+UR  - https://www.jstor.org/stable/1913386
+N1  - RBC 起源，DSGE 的方法论起点 | zotero_key: Kydland1982TimeToBuild
+KW  - DSGE
+KW  - RBC
+KW  - 经典
+ER  -
+
+TY  - JOUR
+TI  - Shocks and Frictions in US Business Cycles: A Bayesian DSGE Approach
+AU  - Smets, Frank
+AU  - Wouters, Rafael
+PY  - 2007
+T2  - American Economic Review
+VL  - 97
+IS  - 3
+SP  - 586
+EP  - 606
+DO  - 10.1257/aer.97.3.586
+UR  - https://www.aeaweb.org/articles?id=10.1257/aer.97.3.586
+N1  - 中型新凯恩斯 DSGE 的行业标杆，Dynare 有官方案例文件 | zotero_key: Smets2007ShocksFrictions
+KW  - DSGE
+KW  - 新凯恩斯
+KW  - 贝叶斯估计
+ER  -
+
+TY  - JOUR
+TI  - Nominal Rigidities and the Dynamic Effects of a Shock to Monetary Policy
+AU  - Christiano, Lawrence J.
+AU  - Eichenbaum, Martin
+AU  - Evans, Charles L.
+PY  - 2005
+T2  - Journal of Political Economy
+VL  - 113
+IS  - 1
+SP  - 1
+EP  - 45
+DO  - 10.1086/426038
+UR  - https://www.journals.uchicago.edu/doi/10.1086/426038
+N1  - 货币政策冲击传导的基准 DSGE | zotero_key: Christiano2005NominalRigidities
+KW  - DSGE
+KW  - 货币政策
+KW  - 名义刚性
+ER  -
+
+TY  - JOUR
+TI  - Bayesian Analysis of DSGE Models
+AU  - An, Sungbae
+AU  - Schorfheide, Frank
+PY  - 2007
+T2  - Econometric Reviews
+VL  - 26
+IS  - 2-4
+SP  - 113
+EP  - 172
+DO  - 10.1080/07474930701220071
+UR  - https://doi.org/10.1080/07474930701220071
+N1  - DSGE 贝叶斯估计的标准综述（先验-似然-后验全流程） | zotero_key: An2007BayesianDSGE
+KW  - DSGE
+KW  - 贝叶斯估计
+KW  - 方法综述
+ER  -
+
+TY  - JOUR
+TI  - The state of New Keynesian economics: a partial assessment
+AU  - Galí, Jordi
+PY  - 2018
+T2  - Journal of Economic Perspectives
+VL  - 32
+IS  - 3
+SP  - 87
+EP  - 112
+DO  - 10.1257/jep.32.3.87
+UR  - https://www.aeaweb.org/articles?id=10.1257/jep.32.3.87
+N1  - 新凯恩斯阵营核心人物对批评的回应 | zotero_key: Gali2018NewKeynesianAssessment
+KW  - DSGE
+KW  - 新凯恩斯
+KW  - 方法论
+ER  -
+
+TY  - JOUR
+TI  - Monetary Policy According to HANK
+AU  - Kaplan, Greg
+AU  - Moll, Benjamin
+AU  - Violante, Giovanni L.
+PY  - 2018
+T2  - American Economic Review
+VL  - 108
+IS  - 3
+SP  - 697
+EP  - 743
+DO  - 10.1257/aer.20160042
+UR  - https://www.aeaweb.org/articles?id=10.1257/aer.20160042
+N1  - HANK：把家庭异质性装进新凯恩斯框架——DSGE 对 ABM 批评的内部回应，对照实验的"中间档" | zotero_key: Kaplan2018HANK
+KW  - DSGE
+KW  - HANK
+KW  - 异质性
+ER  -
+
+TY  - JOUR
+TI  - Environmental policy and macroeconomic dynamics in a new Keynesian model
+AU  - Annicchiarico, Barbara
+AU  - Di Dio, Fabio
+PY  - 2015
+T2  - Journal of Environmental Economics and Management
+VL  - 69
+SP  - 1
+EP  - 21
+DO  - 10.1016/j.jeem.2014.10.002
+UR  - https://doi.org/10.1016/j.jeem.2014.10.002
+N1  - E-DSGE 基准模型：排放进入生产函数 + 环境政策规则，本项目 DSGE 底稿 | zotero_key: Annicchiarico2015EnvNK
+KW  - 环境DSGE
+KW  - 新凯恩斯
+KW  - 排放政策
+ER  -
+
+TY  - JOUR
+TI  - How should environmental policy respond to business cycles? Optimal policy under persistent productivity shocks
+AU  - Heutel, Garth
+PY  - 2012
+T2  - Review of Economic Dynamics
+VL  - 15
+IS  - 2
+SP  - 244
+EP  - 264
+UR  - https://www.sciencedirect.com/science/article/pii/S1094202511000444
+N1  - 环境政策的周期性设计：碳税/配额要不要随周期调整 | zotero_key: Heutel2012EnvPolicyBusinessCycles
+KW  - 环境DSGE
+KW  - 经济周期
+KW  - 政策设计
+ER  -
+
+TY  - JOUR
+TI  - Emissions targets and the real business cycle: Intensity targets versus caps or taxes
+AU  - Fischer, Carolyn
+AU  - Springborn, Michael
+PY  - 2011
+T2  - Journal of Environmental Economics and Management
+VL  - 62
+IS  - 3
+SP  - 352
+EP  - 366
+UR  - https://doi.org/10.1016/j.jeem.2011.04.003
+N1  - RBC 框架下比较强度目标/总量配额/碳税三种工具——政策工具对照的直接模板 | zotero_key: Fischer2011EmissionsTargets
+KW  - 环境DSGE
+KW  - 政策工具对比
+ER  -
+
+TY  - JOUR
+TI  - Optimal Taxes on Fossil Fuel in General Equilibrium
+AU  - Golosov, Mikhail
+AU  - Hassler, John
+AU  - Krusell, Per
+AU  - Tsyvinski, Aleh
+PY  - 2014
+T2  - Econometrica
+VL  - 82
+IS  - 1
+SP  - 41
+EP  - 88
+DO  - 10.3982/ECTA10217
+UR  - https://doi.org/10.3982/ECTA10217
+N1  - 一般均衡最优碳税的解析解，气候 DSGE 的福利基准 | zotero_key: Golosov2014OptimalFossilTax
+KW  - 环境DSGE
+KW  - 碳税
+KW  - 最优政策
+ER  -
+
+TY  - JOUR
+TI  - Climate actions and macro-financial stability: The role of central banks
+AU  - Diluiso, Francesca
+AU  - Annicchiarico, Barbara
+AU  - Kalkuhl, Matthias
+AU  - Minx, Jan C.
+PY  - 2021
+T2  - Journal of Environmental Economics and Management
+VL  - 110
+DO  - 10.1016/j.jeem.2021.102548
+UR  - https://doi.org/10.1016/j.jeem.2021.102548
+N1  - 气候政策 × 金融摩擦的 DSGE：绿色补贴与宏观金融稳定 | zotero_key: Diluiso2021ClimateMacroFinancial
+KW  - 环境DSGE
+KW  - 金融稳定
+KW  - 央行
+ER  -
+
+TY  - JOUR
+TI  - Whatever it takes to save the planet? Central banks and unconventional green policy
+AU  - Ferrari, Alessandro
+AU  - Nispi Landi, Valerio
+PY  - 2024
+T2  - Macroeconomic Dynamics
+VL  - 28
+IS  - 2
+SP  - 299
+EP  - 324
+UR  - https://www.cambridge.org/core/journals/macroeconomic-dynamics/article/97E69CDC877B400B457DC9A618DDC0AD
+N1  - 绿色 QE 的 DSGE 分析：绿色/棕色部门双企业结构（可借鉴为本项目的部门划分） | zotero_key: Ferrari2024WhateverPlanet
+KW  - 环境DSGE
+KW  - 绿色QE
+KW  - 双部门
+ER  -
+
+TY  - JOUR
+TI  - Business Cycles and Environmental Policy: A Primer
+AU  - Annicchiarico, Barbara
+AU  - Carattini, Stefano
+AU  - Fischer, Carolyn
+AU  - Heutel, Garth
+PY  - 2021
+T2  - Environmental and Energy Policy and the Economy
+VL  - 2
+UR  - https://www.nber.org/papers/w29032
+N1  - 环境政策与经济周期文献综述（NBER WP 29032），环境 DSGE 组的总索引 | zotero_key: Annicchiarico2021BusinessCyclesEnvPrimer
+KW  - 环境DSGE
+KW  - 综述
+ER  -
+
+TY  - JOUR
+TI  - And Then He Wasn't a She: Climate Change and Green Transitions in an Agent-Based Integrated Assessment Model
+AU  - Lamperti, Francesco
+AU  - Dosi, Giovanni
+AU  - Napoletano, Mauro
+AU  - Roventini, Andrea
+AU  - Sapio, Alessandro
+PY  - 2020
+T2  - Technological Forecasting and Social Change
+VL  - 150
+DO  - 10.1016/j.techfore.2019.119780
+UR  - https://doi.org/10.1016/j.techfore.2019.119780
+N1  - 绿色转型的 ABM-IAM：与本项目 ABM 侧同阵营，可直接对照其政策实验设计 | zotero_key: Lamperti2020AndThenHeWasnt
+KW  - ABM
+KW  - 绿色转型
+KW  - IAM
+ER  -
+
+TY  - JOUR
+TI  - The public costs of climate-induced financial instability
+AU  - Lamperti, Francesco
+AU  - Bosetti, Valentina
+AU  - Roventini, Andrea
+AU  - Tavoni, Massimo
+PY  - 2019
+T2  - Nature Climate Change
+VL  - 9
+SP  - 829
+EP  - 833
+DO  - 10.1038/s41558-019-0607-5
+UR  - https://doi.org/10.1038/s41558-019-0607-5
+N1  - ABM 侧的气候金融不稳定证据 | zotero_key: Lamperti2019PublicCostsClimate
+KW  - ABM
+KW  - 气候金融
+ER  -
+
+TY  - JOUR
+TI  - Scrutiny, Norms, and Selective Disclosure: A Global Study of Greenwashing
+AU  - Marquis, Christopher
+AU  - Toffel, Michael W.
+AU  - Zhou, Yanhua
+PY  - 2016
+T2  - Organization Science
+VL  - 27
+IS  - 2
+SP  - 483
+EP  - 504
+DO  - 10.1287/orsc.2015.1039
+UR  - https://doi.org/10.1287/orsc.2015.1039
+N1  - 漂绿的全球实证：审查强度与社会规范如何影响选择性披露 | zotero_key: Marquis2016SelectiveDisclosure
+KW  - 漂绿
+KW  - 实证
+KW  - 信息披露
+ER  -
+
+TY  - JOUR
+TI  - Greenwashing in ESG information disclosure: An intertemporal signaling game approach
+AU  - Xu, Xiaoyuan
+AU  - Li, Zhiguo
+AU  - Liu, Fengling
+PY  - 2025
+T2  - International Journal of Production Economics
+VL  - 287
+DO  - 10.1016/j.ijpe.2025.109674
+UR  - https://doi.org/10.1016/j.ijpe.2025.109674
+N1  - 漂绿的跨期信号博弈：把"漂"写进优化问题的现成形式化，DSGE 版微观块的理论锚 | zotero_key: Xu2025GreenwashingSignaling
+KW  - 漂绿
+KW  - 信号博弈
+KW  - ESG披露
+ER  -
